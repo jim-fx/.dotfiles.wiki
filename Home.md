@@ -1,1 +1,1 @@
-![scrn-2024-07-20-13-49-17](https://github.com/user-attachments/assets/dee6cb9a-86f5-4fab-94e2-9cb5f36cd9aa)
+![screenshot](https://github.com/user-attachments/assets/157b4ac0-33ac-42d7-8771-942d6b0b66e4)
